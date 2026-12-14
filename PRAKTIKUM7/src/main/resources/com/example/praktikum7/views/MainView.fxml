@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+
+<TabPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+         fx:controller="com.example.praktikum7.controller.MainController">
+    <tabs>
+        <Tab closable="false" text="Data Pelanggan">
+            <content>
+                <fx:include fx:id="pelangganTab" source="PelangganView.fxml"/>
+            </content>
+        </Tab>
+        <Tab closable="false" text="Data Buku">
+            <content>
+                <fx:include fx:id="bukuTab" source="BukuView.fxml"/>
+            </content>
+        </Tab>
+        <Tab fx:id="penjualanTabContainer" closable="false" text="Data Penjualan">
+            <content>
+                <fx:include fx:id="penjualanTab" source="PenjualanView.fxml"/>
+            </content>
+        </Tab>
+    </tabs>
+</TabPane>
